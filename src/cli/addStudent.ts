@@ -44,7 +44,6 @@ export async function addStudentCommand(): Promise<void> {
     return;
   }
 
-  // Your Student constructor will validate 0–100 (from validateGrade)
   const student = new Student(res.firstName, res.lastName, res.english, res.math, res.history);
   addStudent(student);
 
